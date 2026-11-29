@@ -158,6 +158,19 @@
   ],
   "projects": [
     {
+      "title": "Interactive Lessons Platform",
+      "description": "A Blazor WebAssembly platform I built and use in my programming and database classes. The SQL module runs a real SQLite database in the browser: students read short lessons, run live examples, take mini quizzes and solve tasks that are checked automatically by comparing their query results with the expected ones. Content is in Bulgarian and is loaded from JSON, so new lessons need no code changes. Available on request.",
+      "tags": [
+        "C#",
+        "Blazor WebAssembly",
+        "SQLite (sql.js)",
+        "JavaScript interop",
+        "Cloudflare Pages"
+      ],
+      "status": "Live",
+      "image": "img/lessons-sql.jpg"
+    },
+    {
       "title": "School Website",
       "description": "Redesigned and launched a high school's official website on WordPress: modern responsive design, restructured content and web accessibility compliance. I maintain the site and publish updates.",
       "tags": [
@@ -179,16 +192,6 @@
       ],
       "repoUrl": "https://github.com/NenoNenov/NenoNenov.github.io",
       "status": "Live"
-    },
-    {
-      "title": "Interactive Lessons",
-      "description": "Interactive web-based lessons for programming and IT classes: quizzes, step-by-step code examples and exercises for students.",
-      "tags": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "status": "In progress"
     }
   ],
   "certificates": [
