@@ -146,6 +146,7 @@ else
 
     protected override async Task OnInitializedAsync()
     {
-        data = await Http.GetFromJsonAsync<PortfolioData>("data/portfolio.json");
+        // Cache-busting query so visitors always get the latest content after a deploy.
+        data = await Http.GetFromJsonAsync<PortfolioData>($"data/portfolio.json?v={DateTime.UtcNow.Ticks}");
     }
 }
