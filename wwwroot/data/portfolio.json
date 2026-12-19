@@ -7,6 +7,7 @@
       "I'm a full-stack .NET developer with 2 years of commercial experience building and maintaining business web applications with ASP.NET, .NET Core and Microsoft SQL Server.",
       "On the backend I build REST APIs, services and business logic in C#, design databases and write SQL queries and stored procedures. On the frontend I create responsive pages and UI improvements with JavaScript, HTML, CSS and Bootstrap.",
       "I enjoy improving existing systems as much as building new ones: debugging, optimizing and keeping enterprise applications reliable.",
+      "In my free time I build a private AI assistant in .NET that runs a local language model with tool-calling agents, fully offline.",
       "My background also includes system and embedded programming in C on Linux, and a Master's degree in Software Engineering and Artificial Intelligence. Alongside development I teach programming, which keeps my fundamentals sharp and my explanations clear."
     ],
     "location": "Karlovo, Bulgaria · Available for remote work",
@@ -116,7 +117,9 @@
         "Visual Studio",
         "Microsoft Azure",
         "Linux",
-        "C / C++"
+        "C / C++",
+        "Ollama",
+        "WPF"
       ]
     }
   ],
@@ -157,6 +160,21 @@
     }
   ],
   "projects": [
+    {
+      "title": "Private AI Assistant",
+      "description": "A personal voice assistant that runs entirely on my own PC, offline and without paid services or cloud APIs. A .NET 10 solution split into Core, AI, API and Windows client projects: an ASP.NET Core API bound to localhost, a local LLM (Qwen3 via Ollama) with an agent loop that calls approved local tools, and a WPF desktop app with an animated voice orb, live hardware monitoring with custom charts, and background agents for reminders, voice notes, automatic game mode and a weekly system report. Bulgarian speech recognition and text-to-speech run locally in Python (XLS-R / Whisper, Piper). A small mobile web page lets me send it tasks from my phone over a private network.",
+      "tags": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "WPF",
+        "Ollama",
+        "Local LLM",
+        "AI agents",
+        "Python"
+      ],
+      "status": "Personal project"
+    },
     {
       "title": "Interactive Lessons Platform",
       "description": "A Blazor WebAssembly platform I built and use in my programming and database classes. The SQL module runs a real SQLite database in the browser: students read short lessons, run live examples, take mini quizzes and solve tasks that are checked automatically by comparing their query results with the expected ones. Content is in Bulgarian and is loaded from JSON, so new lessons need no code changes. Available on request.",
